@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Packly
 
-## Getting Started
+**Packly** is a smart packing list app that helps you organize what you wear and bring on every trip — without starting from scratch each time.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## What you can do
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Create packing collections
+Each collection is a named packing list for a specific trip — "Paris Summer", "Business Trip NYC", "Weekend Getaway". You can have as many as you want.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Add items with photos
+Add clothing and accessories to any collection. Each item has a category (Tops, Bottoms, Footwear, Outerwear, Underwear, Accessories, Toiletries), an optional name, and an optional photo so you can see exactly what you're packing.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Reuse items across trips
+Already packed those white sneakers before? Instead of adding them again from scratch, just reuse them from a past collection. The item — including its photo and name — is shared instantly. Update it once and it updates everywhere.
 
-## Learn More
+### Mark items as packed
+Tap the circle on any item to mark it as packed. Keep track of what's done while you're packing your bag.
 
-To learn more about Next.js, take a look at the following resources:
+### Get AI packing suggestions
+Open the suggestions panel for any collection and the app analyses your packing history. It tells you what you almost always bring (but forgot this time) and what's missing compared to similar past trips — so you never leave home without something important.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## How to use it
 
-## Deploy on Vercel
+1. **Sign up or log in** with your email
+2. **Create a collection** and give it a name
+3. **Add items** — upload a photo, pick a category, optionally give it a name
+4. **Reuse items** from past collections with one tap
+5. **Check the AI suggestions** if you want a nudge on what you might be missing
+6. **Mark items as packed** as you load your bag
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Your data
+
+- Your collections and items are private to your account
+- Photos are stored securely in the cloud
+- When you remove an item that's only in one collection, it's fully deleted (including its photo) — no clutter left behind
